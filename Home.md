@@ -13,7 +13,7 @@
 ### Technology Stack:      
 [IDEs and Editors](./IDEs-and-Editors)      
 [Front-End](./Front%E2%80%90End)     
-[Back-End]./Back%E2%80%90End)     
+[Back-End](./Back%E2%80%90End)     
 [Server](./Server)     
 [Hosting Services](./Hosting-Services)        
 

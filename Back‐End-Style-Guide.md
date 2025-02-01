@@ -16,12 +16,6 @@ This section outlines coding standards for the C# back-end.
 
 ---
 
-## Naming Conventions
-- Use `PascalCase` for class names, `camelCase` for methods, and `snake_case` for variables.
-- Prefix interfaces with `I` (e.g., `IUserService`).
-
----
-
 ## Error Handling
 - Use `try-catch` blocks for error handling.
 - Log errors using Serilog.

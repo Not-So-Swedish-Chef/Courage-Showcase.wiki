@@ -4,7 +4,7 @@
 This style guide establishes consistent design patterns and coding practices for the front-end of the CCC Portal using Next.JS and Tailwind CSS. 
 ## 2. Project Structure
 ```
-my-nextjs-app/
+CCC-Frontend/
 │── components/       # Reusable UI components
 │── pages/            # Next.js pages
 │── styles/           # Global styles (if needed)

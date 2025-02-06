@@ -1,7 +1,7 @@
 ### **Tech Stack for CCC Portal Front-End**  
 - **Framework**: Next.js (React-based)  
 - **Styling**: Tailwind CSS  
-- **State Management**: React Context API / Zustand / Recoil  
+- **State Management**: React Context API
 - **Forms & Validation**: HTML5, Tailwind utilities  
 - **Images**: next/image for optimization  
 - **Performance**: Lazy loading (dynamic imports), caching (getStaticProps, getServerSideProps)  

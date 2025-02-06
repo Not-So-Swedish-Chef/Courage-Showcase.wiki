@@ -23,5 +23,5 @@ This section outlines coding standards for the C# back-end.
 ---
 
 ## Testing
-- Use JUnit for unit testing.
+- Use xUnit for unit testing.
 - Mock dependencies with Moq.

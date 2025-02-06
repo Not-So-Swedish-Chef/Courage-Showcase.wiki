@@ -1,5 +1,9 @@
+### General Information:     
+[Meet The Team](./Team)     
+[Meet Courage Culture Club](./CCC)
+[Vocabulary Used](./Vocabulary)
 
-
+***
 
 ### Coding Standards:    
 [General Practices](./General-Guidelines)      

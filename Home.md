@@ -1,6 +1,6 @@
 ### General Information:     
 [Meet The Team](./Team)     
-[Meet Courage Culture Club](./CCC)     
+[Meet Courage Culture Club](./Courage-Culture-Club)     
 [Vocabulary Used](./Vocabulary)
 
 ***

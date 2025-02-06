@@ -9,8 +9,8 @@
 [General Practices](./General-Guidelines)      
 [Vocabulary / Naming Conventions](./Coding-Vocabulary)     
 [Front-End Style Guide](./Front%E2%80%90End-Style-Guide)     
-[Back-End Style Guide](./wiki/Back%E2%80%90End-Style-Guide)     
-[Server Style Guides](./wiki/Server-Style-Guide)
+[Back-End Style Guide](./Back%E2%80%90End-Style-Guide)     
+[Server Style Guides](./Server-Style-Guide)
 
 ***
 

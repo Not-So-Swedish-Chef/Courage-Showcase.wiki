@@ -1,7 +1,7 @@
 ### Team Members:
 
-Project Manager: [Evan VanDuzer](./Evan)     
-Developers: [Ahmed Muqarrib](./Ahmed), [Robert Orazu](./Robert), and [Sheng Wang](./Sheng)
+Project Manager: [Evan VanDuzer](./Evan-VanDuzer)     
+Developers: [Ahmed Muqarrib](./Ahmed-Muqarrib), [Robert Orazu](./Robert-Orazu), and [Sheng Wang](./Sheng-Wang)
 
 ***
 

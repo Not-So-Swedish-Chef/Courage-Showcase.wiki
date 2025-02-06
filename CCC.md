@@ -1,0 +1,3 @@
+Courage Culture Club was started by Lisa Anderson in 2023 in response to an abysmal system of connecting those with disabilities to the support they need, particularly after the 18th birthday. To date, she has hosted several events, including Ice Cream CONEctions, Caregiver Conversations, and Support Connections, each targeted to reduce the social stigma revolving around physical disabilities and providing support to caregivers while also fostering a community for those with disabilities.
+
+[Learn More Here!](https://couragecultureclub.com)

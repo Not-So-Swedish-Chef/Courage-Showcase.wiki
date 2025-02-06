@@ -3,13 +3,11 @@
 ***
 
 **General Information**     
-[Meet the Team](./Team)
-
-* [Evan](./Evan-VanDuzer)    
-* [Ahmed](./Ahmed-Muqarrib)    
-* [Robert](./Robert-Orazu)    
-* [Sheng](./Sheng-Wang)
-
+[Meet the Team](./Team)    
+\- [Evan VanDuzer](./Evan-VanDuzer)    
+\- [Ahmed Muqarrib](./Ahmed-Muqarrib)    
+\- [Robert Orazu](./Robert-Orazu)    
+\- [Sheng Wang](./Sheng-Wang)    
 [Courage Culture Club](./Courage-Culture-Club)    
 [Portal](./The-Portal)    
 [Vocabulary](./Vocabulary)

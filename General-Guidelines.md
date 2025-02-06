@@ -5,7 +5,7 @@ This section outlines the general coding principles and practices that apply to 
 ---
 
 ## Formatting Rules
-- **Indentation**: Use 2 spaces for front-end code (Angular/React) and 4 spaces for back-end (C#).
+- **Indentation**: Use 2 spaces for HTML/CSS code and 4 spaces for remaining code.
 - **Line Length**: Limit lines to 120 characters.
 - **File Naming**:
   - Use `PascalCase` for class and component files (e.g., `UserProfile.tsx`).

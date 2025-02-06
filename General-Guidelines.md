@@ -31,5 +31,5 @@ This section outlines the general coding principles and practices that apply to 
 
 ## Testing
 - Write unit tests for all critical functionality.
-- Use Jest for front-end, JUnit for back-end, and Mocha for server-side testing.
+- Use Jest for front-end, xUnit for back-end, and Mocha for server-side testing.
 - Aim for at least 80% test coverage.

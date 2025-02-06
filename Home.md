@@ -10,7 +10,7 @@
 [Vocabulary / Naming Conventions](./Coding-Vocabulary)     
 [Front-End Style Guide](./Front%E2%80%90End-Style-Guide)     
 [Back-End Style Guide](./Back%E2%80%90End-Style-Guide)     
-[Server Style Guides](./Server-Style-Guide)
+[Server Style Guide](./Server-Style-Guide)
 
 ***
 

@@ -1,4 +1,4 @@
-**# Tech Stack for CCC Portal Back-End**
+**Tech Stack for CCC Portal Back-End**
 **Framework:** ASP.NET Core
 **Database:** SQL Server with Entity Framework Core
 **API Design:** RESTful API with Controllers

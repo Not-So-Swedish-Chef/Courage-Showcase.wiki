@@ -4,6 +4,10 @@
 
 **General Information**     
 [Meet the Team](./Team)    
+* [Evan](./Evan-VanDuzer)    
+* [Ahmed](./Ahmed-Muqarrib)    
+* [Robert](./Robert-Orazu)    
+* [Sheng](./Sheng-Wang)    
 [Courage Culture Club](./Courage-Culture-Club)    
 [Portal](./The-Portal)    
 [Vocabulary](./Vocabulary)

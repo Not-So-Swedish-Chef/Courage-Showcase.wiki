@@ -14,7 +14,7 @@ This section outlines the general coding principles and practices that apply to 
   - Use comments to explain *why* something is done, not *what* the code does.
   - For multi-line comments, use:
     ```
-    /**
+    /*
      * This is a multi-line comment.
      */
     ```

@@ -16,7 +16,7 @@
 
 **Coding Standards**    
 [General Practices](./General-Guidelines)      
-[Naming Conventions](./Coding-Vocabulary)     
+[Coding Vocabulary](./Coding-Vocabulary)     
 [Front-End Style Guide](./Front%E2%80%90End-Style-Guide)     
 [Back-End Style Guide](./Back%E2%80%90End-Style-Guide)     
 [Server Style Guide](./Server-Style-Guide)

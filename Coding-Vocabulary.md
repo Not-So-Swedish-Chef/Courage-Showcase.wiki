@@ -1,9 +1,10 @@
 ## To maintain consistency in the codebase, please adhere to the following naming conventions:
 
-- **camelCase** for functions and methods (e.g., `calculateTotal()`).
-- **flatcase** for modules (e.g., `mymodule`).
-- **PascalCase** for structs and traits (e.g., `MyStruct`).
-- **snake_case** for variables (e.g., `total_count`).
-- **MACRO_CASE** for constants (e.g., `MAX_SIZE`).
-- **kebab-case** for filesystem entities (e.g., `my-file.txt`).
-- **snake_colon:case** for implementations (e.g., `my_implementation:case`).
+### Back-end in C#:
+
+- **PascalCase** for functions and methods (e.g., `CalculateTotal()`).
+- **PascalCase** for classes, structs, interfaces (e.g., `MyClass`, `MyStruct`, `IMyInterface`).
+- **camelCase** for local variables, method parameters, and private fields (e.g., `totalCount`, `_userRepository`).
+- **MACRO_CASE** for constants (e.g., `MAX_SIZE`, `DEFAULT_TIMEOUT`).
+- **kebab-case** for filesystem entities shared externally (e.g., `readme-file.md`, `data-export.csv`).
+- **PascalCase** for implementation classes (e.g., `SqlUserRepository`, `EmailService`).

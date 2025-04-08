@@ -12,7 +12,11 @@ What this Accomplishes:
 
 ### GitHub Actions           
 Why GitHub Actions?          
-* [Purpose]         
+* To automate tasks such as building, testing, and deploying the application directly from the GitHub repository.
+* Helps maintain code quality and catch issues early through continuous integration.      
 
 What this Accomplishes:           
-* [What it Does]
+* Automatically runs unit tests on each push or pull request, ensuring stability.
+* Provides instant feedback to developers with build/test results.
+* Streamlines the CI/CD pipeline, reducing manual effort and chances of human error.
+* Makes collaboration smoother by enforcing consistent workflows across the team.

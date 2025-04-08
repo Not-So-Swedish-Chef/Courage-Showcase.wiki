@@ -59,3 +59,67 @@ This section outlines coding standards for the C# back-end.
 ## Testing
 - Use xUnit for unit testing.
 - Mock dependencies with Moq.
+
+---
+
+## Dependency Injection
+
+- Register services, repositories, and DbContext in `Program.cs`.
+- Use:
+  - `Scoped` for services and repositories.
+  - `Singleton` for stateless helpers.
+
+---
+
+## Configuration
+
+- Store sensitive data (like JWT secrets) in `appsettings.json` or environment variables.
+- Use `IConfiguration` with strongly typed objects.
+
+---
+
+## Database
+
+- Use **EF Core** for ORM.
+- Define relationships in `OnModelCreating()` in `ApplicationDbContext`.
+- Use migrations to manage schema:
+
+```bash
+dotnet ef migrations add <MigrationName>
+dotnet ef database update
+```
+
+---
+
+## API Conventions
+
+- Follow RESTful patterns:
+
+```
+GET    /api/users/{id}
+POST   /api/events
+PUT    /api/users/{id}
+DELETE /api/events/{id}
+```
+
+- Use appropriate HTTP status codes: `200`, `201`, `400`, `401`, `404`, `500`.
+- Document routes with **Swagger**.
+
+---
+
+## Security
+
+- Validate all JWTs on every request.
+- Sanitize all input.
+- Never return sensitive data in responses.
+
+---
+
+## Tools & Libraries
+
+- ✅ EF Core  
+- ✅ Swagger / Swashbuckle  
+- ✅ xUnit  
+- ✅ Moq  
+- ✅ AutoMapper
+---

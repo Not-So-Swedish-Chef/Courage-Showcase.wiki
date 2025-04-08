@@ -1,7 +1,15 @@
-### Docker
+### Docker           
+Why Docker?          
+* [Purpose]         
 
+What this Accomplishes:           
+* [What it Does]
 
 ***
 
+### GitHub Actions           
+Why GitHub Actions?          
+* [Purpose]         
 
-### GitHub Actions
+What this Accomplishes:           
+* [What it Does]

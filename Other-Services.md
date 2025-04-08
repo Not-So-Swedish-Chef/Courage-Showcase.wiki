@@ -1,6 +1,6 @@
 ### Docker           
 Why Docker?          
-* To ensure consistent environments across development, testing, and production by containerizing both the frontend (Next.js) and backend (ASP.NET Core).        
+* To ensure consistent environments across development, testing, and production by containerizing the frontend (Next.js), backend (ASP.NET Core) and any Data source.    
 
 What this Accomplishes:           
 * Simplifies setup and deployment by packaging the entire fullstack application and its dependencies into isolated containers.

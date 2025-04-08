@@ -20,7 +20,7 @@
 [Front-End](./Front%E2%80%90End)     
 [Back-End](./Back%E2%80%90End)     
 [Server](./Server)     
-[Hosting Services](./Hosting-Services)
+[Hosting Services](./Hosting-Services)         
 [Other Services](./Other-Services)        
 
 ***
